@@ -62,16 +62,13 @@ In Synapse Studio, run scripts from `synapse/serverless_sql/` in numeric order. 
 ## 10. Monitoring and Troubleshooting
 Use Synapse query output, Serverless SQL error messages, and validation queries. Most issues come from incorrect ADLS paths, missing permissions, mismatched file formats, or changed CSV headers.
 
-## 11. Screenshots
-Screenshots are not faked. Add Synapse Studio SQL results, external table views, and Power BI connection screenshots after running the project in Azure.
-
-## 12. Key Learnings
+## 11. Key Learnings
 - How Serverless SQL external tables work.
 - How external file formats map lake files to SQL.
 - How reporting views simplify Power BI consumption.
 - Why path management and validation are important in lake reporting.
 
-## 13. Future Improvements
+## 12. Future Improvements
 - Partition Parquet files by sales date.
 - Add more reporting views for returns and customer segments.
 - Add Power BI dashboard screenshots after building a local report.
