@@ -1,6 +1,8 @@
 # Screenshots
 
-Add real screenshots here after running this project in Azure Synapse and Power BI. Do not add fake or edited screenshots.
+This folder includes illustrative mock screenshots for portfolio layout preview. They are clearly watermarked and are not real Azure Synapse or Power BI execution screenshots.
+
+After running the project in Azure Synapse and Power BI, replace these mock images with real screenshots from your own Serverless SQL queries and Power BI model.
 
 Recommended files:
 
