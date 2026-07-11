@@ -37,35 +37,29 @@ scripts/                      Python standard library sample data generator
 ## 6. Dataset
 The synthetic sales analytics dataset includes transactions, customers, products, and regions. It is intentionally small and safe to publish.
 
-### Analytics Output Images & Artifacts
-This section shows sample reporting outputs generated from the synthetic sales analytics data. These visuals represent the type of Power BI-ready insights that can be produced from Synapse Serverless SQL reporting views.
+### Analytics Dashboards & Artifacts
+This section contains dashboard-style outputs generated from the synthetic sales analytics data. These visuals represent the type of Power BI-ready insights that can be produced from Synapse Serverless SQL reporting views.
 
 ---
 
 #### Synapse Daily Sales Summary Output
 Shows sales movement by transaction date. This output maps to the reporting use case behind `vw_daily_sales_summary`.
 
-<p align="center">
-  <img src="docs/output_images/synapse-daily-sales-summary.png" alt="Synapse daily sales summary" width="900">
-</p>
+![Synapse daily sales summary](docs/output_images/synapse-daily-sales-summary.png)
 
 ---
 
 #### Synapse Region Sales Performance Output
 Compares total sales by region. This helps demonstrate how external tables and SQL views can support regional sales analysis.
 
-<p align="center">
-  <img src="docs/output_images/synapse-region-sales-performance.png" alt="Synapse region sales performance" width="900">
-</p>
+![Synapse region sales performance](docs/output_images/synapse-region-sales-performance.png)
 
 ---
 
 #### Synapse Product Sales Performance Output
 Ranks products by sales amount. This output represents a Power BI-friendly business view created from Synapse query results.
 
-<p align="center">
-  <img src="docs/output_images/synapse-product-sales-performance.png" alt="Synapse product sales performance" width="900">
-</p>
+![Synapse product sales performance](docs/output_images/synapse-product-sales-performance.png)
 
 ## 7. Processing Flow
 1. Generate local sample CSV files.
