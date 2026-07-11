@@ -24,6 +24,9 @@ Create a Synapse Serverless SQL project that defines external data sources, exte
 ## 4. Architecture
 CSV files are generated locally and uploaded to ADLS. A Synapse Spark notebook can prepare Parquet files. Serverless SQL creates external data sources, file formats, external tables, and views for reporting.
 
+### End-to-End System Architecture
+![Synapse Reporting Architecture Flow](docs/architecture_diagrams/synapse-reporting-flow.png)
+
 ## 5. Folder Structure
 ```text
 synapse/serverless_sql/       Serverless SQL scripts
