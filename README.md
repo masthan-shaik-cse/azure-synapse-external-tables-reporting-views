@@ -37,6 +37,15 @@ scripts/                      Python standard library sample data generator
 ## 6. Dataset
 The synthetic sales analytics dataset includes transactions, customers, products, and regions. It is intentionally small and safe to publish.
 
+### Output Images
+These charts are generated from the synthetic sales analytics sample data included in this repository.
+
+![Synapse daily sales summary](docs/output_images/synapse-daily-sales-summary.png)
+
+![Synapse region sales performance](docs/output_images/synapse-region-sales-performance.png)
+
+![Synapse product sales performance](docs/output_images/synapse-product-sales-performance.png)
+
 ## 7. Processing Flow
 1. Generate local sample CSV files.
 2. Upload files to ADLS.
