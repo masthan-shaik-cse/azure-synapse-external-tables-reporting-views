@@ -27,6 +27,11 @@ CSV files are generated locally and uploaded to ADLS. A Synapse Spark notebook c
 ### End-to-End System Architecture
 ![Synapse Reporting Architecture Flow](docs/architecture_diagrams/synapse-reporting-flow.png)
 
+---
+
+### Reporting Star Schema
+![Synapse Reporting Star Schema](docs/architecture_diagrams/synapse-reporting-star-schema.png)
+
 ## 5. Folder Structure
 ```text
 synapse/serverless_sql/       Serverless SQL scripts
@@ -41,28 +46,49 @@ scripts/                      Python standard library sample data generator
 The synthetic sales analytics dataset includes transactions, customers, products, and regions. It is intentionally small and safe to publish.
 
 ### Analytics Dashboards & Artifacts
-This section contains dashboard-style outputs generated from the synthetic sales analytics data. These visuals represent the type of Power BI-ready insights that can be produced from Synapse Serverless SQL reporting views.
+This section contains dashboard-style outputs generated from the synthetic sales analytics data. These visuals follow a professional BI-style layout with filters, KPI cards, validation panels, and project-specific charts.
 
 ---
 
-#### Synapse Daily Sales Summary Output
+#### Synapse External Table Overview Dashboard
+Shows external table coverage, row counts, Serverless SQL objects, and script execution order.
+
+![Synapse external table overview dashboard](docs/output_images/synapse-external-table-overview.png)
+
+---
+
+#### Synapse Daily Sales Summary Dashboard
 Shows sales movement by transaction date. This output maps to the reporting use case behind `vw_daily_sales_summary`.
 
 ![Synapse daily sales summary](docs/output_images/synapse-daily-sales-summary.png)
 
 ---
 
-#### Synapse Region Sales Performance Output
+#### Synapse Region Sales Performance Dashboard
 Compares total sales by region. This helps demonstrate how external tables and SQL views can support regional sales analysis.
 
 ![Synapse region sales performance](docs/output_images/synapse-region-sales-performance.png)
 
 ---
 
-#### Synapse Product Sales Performance Output
+#### Synapse Product Sales Performance Dashboard
 Ranks products by sales amount. This output represents a Power BI-friendly business view created from Synapse query results.
 
 ![Synapse product sales performance](docs/output_images/synapse-product-sales-performance.png)
+
+---
+
+#### Synapse Power BI Sales Model Dashboard
+Shows a Power BI-ready flattened reporting view, model objects, and region-by-product sales heatmap.
+
+![Synapse Power BI sales model dashboard](docs/output_images/synapse-powerbi-sales-model.png)
+
+---
+
+#### Synapse Validation Queries Dashboard
+Summarizes validation queries for row counts, null checks, duplicates, sample aggregations, top products, and region sales checks.
+
+![Synapse validation dashboard](docs/output_images/synapse-validation-dashboard.png)
 
 ## 7. Processing Flow
 1. Generate local sample CSV files.
